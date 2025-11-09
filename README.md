@@ -1,75 +1,139 @@
 # OpenSpec + Spec-First AI Project Template
 
-> **Stop getting thousand-line code dumps from AI. Start building exactly what you spec'd.**
+> **Think Claude Projects, but cracked. Organized orchestration for any knowledge work project.**
 
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/travcjohnson/openspec-project-template/releases)
 [![OpenSpec](https://img.shields.io/badge/OpenSpec-0.14.0-green.svg)](https://github.com/Fission-AI/OpenSpec)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A production-ready project management system that ensures AI assistants build **exactly** what you specify, in small reviewable chunks, with full historical context.
+A production-ready project management system for **any knowledge work** - not just code. Market research, content creation, business analysis, strategic planning, video production - if you're working with AI to create deliverables, this gives you structure, clarity, and full historical context.
 
-**Built by a product manager learning to code. Battle-tested through vibecoding.** 🚀
+**Built by a product manager who got tired of AI chaos. Spec-driven development, reimagined for knowledge workers.** 🚀
 
 ---
 
 ## 🤔 The Problem
 
-You're building with AI (Claude, Cursor, Copilot, whatever) and this keeps happening:
+You're working with AI (Claude, ChatGPT, whatever) and this keeps happening:
 
+### Scenario 1: The Code Dump
 ```
 You: "Add user authentication"
-
 AI: *generates 847 lines of code across 12 files*
-
 You: "Wait, this isn't what I wanted..."
 ```
 
-Sound familiar?
+### Scenario 2: The Research Black Hole
+```
+You: "Research our competitors"
+AI: *generates 50 pages of scattered findings*
+You: "How do I even organize this? What was the original question?"
+```
 
-**The issue:** AI doesn't know what you actually want until you've already reviewed hundreds of lines of code.
+### Scenario 3: The Context Loss
+```
+Day 1: "Write a marketing strategy"
+Day 30: "Why did we decide on this approach again?"
+AI: "I don't have context from that conversation..."
+You: "Great, now I have to reconstruct everything..."
+```
 
-**The cost:** Wasted time, scope creep, "I'll just rewrite this myself" moments, and zero historical context for why decisions were made.
+**The real issue:** AI is powerful, but **chaotic**. Without structure:
+- ❌ You don't know what you're getting until it's already done
+- ❌ No clear definition of "done"
+- ❌ Context gets lost between conversations
+- ❌ Can't track progress or handoff to team members
+- ❌ Every project feels like starting from scratch
 
 ---
 
 ## ✨ The Solution
 
-This template gives you a **spec-driven development workflow** that fixes all of that:
+This template gives you **organized orchestration** for any AI-assisted project:
 
-### Before Implementation:
-1. 📝 **SPEC** - Write what you want (not code, just requirements)
-2. 🤝 **ALIGN** - AI confirms understanding, you approve
-3. ✅ **Only then** does AI start building
+### Before Starting Work:
+1. 📝 **SPEC** - Define the deliverable (market research report, content piece, analysis, feature - whatever you're building)
+2. 🤝 **ALIGN** - AI confirms understanding, you approve the plan
+3. ✅ **Only then** does work begin
 
-### During Implementation:
-4. 🛠️ **EXECUTE** - AI builds **one task at a time** (not wholesale dumps)
-5. ✔️ **VERIFY** - Validate against your original spec
-6. 📦 **ARCHIVE** - Preserve context for the future
+### During Execution:
+4. 🛠️ **EXECUTE** - Work happens **one task at a time** (no overwhelming dumps)
+5. ✔️ **VERIFY** - Validate against your original requirements
+6. 📦 **ARCHIVE** - Preserve full context forever
 
-**Result:** Small, reviewable changes. No surprises. Full traceability.
+**Result:** Clear deliverables. Trackable progress. Complete historical record.
+
+**Think of it as:** Git for knowledge work. Project management for AI collaboration. Claude Projects with actual structure.
+
+---
+
+## 🎯 What You Can Build With This
+
+This isn't just for code. It's for **any deliverable**:
+
+### 📊 Business & Strategy
+- **Market research reports** - Define scope → Research → Synthesize → Archive findings
+- **Competitive analysis** - Track methodology, preserve insights, audit trail
+- **Business plans** - Section-by-section with clear acceptance criteria
+- **Strategic roadmaps** - Versioned, contextual, traceable
+
+### ✍️ Content & Creative
+- **Blog posts & articles** - Outline → Draft → Edit → Publish (all tracked)
+- **Marketing campaigns** - Strategy → Assets → Copy → Launch (with full context)
+- **Video production workflows** - Pre-production → Production → Post (specs for each phase)
+- **Social media calendars** - Planned, reviewed, archived
+
+### 🔬 Research & Analysis
+- **Data analysis projects** - Questions → Methods → Findings → Reports
+- **Literature reviews** - Sources → Synthesis → Conclusions (all preserved)
+- **User research** - Protocol → Interviews → Insights → Recommendations
+- **Technical documentation** - Incremental, reviewable, contextual
+
+### 💻 Technical Projects
+- **Software features** - Requirements → Implementation → Testing → Deployment
+- **API integrations** - Spec → Build → Verify → Document
+- **Infrastructure changes** - Plan → Execute → Validate → Archive
+- **Bug fixes** - Root cause → Solution → Verification → Knowledge capture
+
+### Why This Works for All of These:
+
+**Same 5-phase workflow, different deliverables:**
+1. Spec what you want (report, feature, analysis, content)
+2. Align with AI on the plan
+3. Execute incrementally
+4. Verify against requirements
+5. Archive with full context
+
+**The power:** It's not about the type of work - it's about having **structure** for AI collaboration.
 
 ---
 
 ## 🎯 Why You'd Want This
 
-### If you're building with AI:
-- ✅ **No more scope creep** - AI builds exactly what's in the spec
-- ✅ **Small, reviewable changes** - 5-10 tasks instead of 500 line dumps
-- ✅ **Clear completion criteria** - You know when you're "done"
-- ✅ **Historical context** - Understand decisions made 6 months ago
+### If you're doing knowledge work with AI:
+- ✅ **No more chaos** - Clear deliverables instead of scattered outputs
+- ✅ **Trackable progress** - Know exactly what's done vs pending
+- ✅ **Context preservation** - Never lose the "why" behind decisions
+- ✅ **Easy handoffs** - Team members can pick up where you left off
 
-### If you're learning to code (like me):
-- ✅ **Learn by doing** - See patterns emerge from real implementations
+### If you're a product manager (like me):
+- ✅ **Familiar workflow** - Specs, user stories, acceptance criteria
+- ✅ **AI as team member** - Same process you'd use with engineers
+- ✅ **Audit trail** - Show stakeholders exactly what was delivered
+- ✅ **Iterate confidently** - Historical context enables smart changes
+
+### If you're learning with AI:
+- ✅ **Learn by doing** - See patterns emerge from real projects
 - ✅ **Understand the "why"** - Specs force you to think through requirements
-- ✅ **Product manager friendly** - Write user stories, get working code
-- ✅ **No CS degree needed** - Start building real projects today
+- ✅ **No expertise needed** - Structure guides you through complexity
+- ✅ **Build portfolio** - Archived projects show your growth
 
-### If you're managing projects:
-- ✅ **Transparent progress** - See exactly what's done vs pending
-- ✅ **Easy handoffs** - Complete context for new team members
-- ✅ **Audit trail** - Every decision documented and timestamped
+### If you're managing deliverables:
+- ✅ **Transparent progress** - Dashboard view of all work
 - ✅ **Quality controls** - Validation at every phase
+- ✅ **Stakeholder updates** - Clear status at any time
+- ✅ **Scope management** - Prevent feature/content creep
 
 ---
 
@@ -101,40 +165,139 @@ Task parser utility, validation helpers, progress tracking
 
 ---
 
-## 💪 Real-World Example
+## 💪 Real-World Examples
+
+### Example 1: Market Research Report
 
 **Before this template:**
 ```
-You: "Build a user dashboard"
-AI: *3 hours later, 1200 lines of code you have to review*
-You: "This is overwhelming, and half of it isn't what I wanted"
+You: "Research our top 5 competitors in the SaaS space"
+AI: *generates 73 pages of unstructured findings*
+You: "Where's the summary? What were the original questions?
+     How do I share this with my team?"
 ```
 
 **With this template:**
 ```bash
-# SPEC Phase (5 minutes)
-/spec-new  # "Build a user dashboard"
-# AI helps you write clear requirements
+# SPEC Phase (10 minutes)
+/spec-new  # "Competitor analysis for SaaS market"
+# Define: scope, research questions, deliverable format
+# Output: Clear spec with acceptance criteria
 
-# ALIGN Phase (2 minutes)
-/spec-read user-dashboard
-# AI: "I understand you want: profile widget, activity feed, settings panel"
-You: "Yes, approved"
+# ALIGN Phase (5 minutes)
+/spec-read competitor-analysis
+# AI: "I understand you want:
+#  - Top 5 competitors by market share
+#  - Pricing comparison matrix
+#  - Feature gap analysis
+#  - Executive summary (2 pages max)"
+You: "Approved"
 
-# EXECUTE Phase (task-by-task)
-/spec-next-task user-dashboard
-# AI: "Task 1: Create profile widget component (30 lines)"
+# EXECUTE Phase (2-3 hours, task-by-task)
+/spec-next-task competitor-analysis
+# Task 1: Identify top 5 competitors (research + validation)
 # ✅ Complete, review, approve
 
-/spec-next-task user-dashboard
-# AI: "Task 2: Add activity feed with mock data (45 lines)"
+/spec-next-task competitor-analysis
+# Task 2: Create pricing comparison matrix
 # ✅ Complete, review, approve
 
 # Continue until done...
-# Each step is small, reviewable, and matches your spec
+# Each deliverable is reviewed before moving forward
+
+# VERIFY Phase (15 min)
+/spec-validate competitor-analysis
+# Check: All research questions answered?
+#        Executive summary < 2 pages?
+#        Sources cited?
+
+# ARCHIVE Phase (2 min)
+/spec-archive competitor-analysis
+# Preserved forever with:
+#  - Original research questions
+#  - Methodology used
+#  - Findings and rationale
+#  - Date completed
 ```
 
-**Result:** Same feature, built incrementally, zero surprises, full control.
+**Result:** Professional deliverable, full traceability, easy to update in 6 months.
+
+---
+
+### Example 2: Content Creation
+
+**Before this template:**
+```
+You: "Write a blog post about our new feature"
+AI: *generates 2000 words*
+You: "This doesn't match our voice... and you missed the key benefit...
+     and wait, what was the target audience again?"
+```
+
+**With this template:**
+```bash
+# SPEC Phase
+/spec-new  # "Blog post: Introducing Smart Analytics"
+# Define:
+#  - Target audience: Product managers at B2B SaaS companies
+#  - Key message: Save 10 hours/week on reporting
+#  - Tone: Professional but approachable
+#  - Length: 800-1200 words
+#  - Required sections: Problem, Solution, How It Works, CTA
+
+# ALIGN Phase
+/spec-read blog-smart-analytics
+# AI confirms understanding, you approve
+
+# EXECUTE Phase (task-by-task)
+# Task 1: Outline (5 bullet points)
+# Task 2: Introduction (hook + problem statement)
+# Task 3: Solution overview (benefits, not features)
+# Task 4: How it works (3 steps)
+# Task 5: CTA (clear next action)
+# Each task reviewed before next begins
+
+# VERIFY Phase
+# Check against original spec:
+#  - Right tone? ✅
+#  - Right length? ✅
+#  - Key message clear? ✅
+#  - All sections included? ✅
+
+# ARCHIVE Phase
+# Future you (or team) can see:
+#  - Why this angle was chosen
+#  - What the target audience was
+#  - How it performed (add later)
+```
+
+**Result:** On-brand content, no surprises, repeatable process.
+
+---
+
+### Example 3: Software Feature (Yes, it still works for code!)
+
+**Before this template:**
+```
+You: "Add user authentication"
+AI: *generates 847 lines across 12 files*
+You: "Wait, I wanted OAuth, not custom auth..."
+```
+
+**With this template:**
+```bash
+# SPEC Phase
+/spec-new  # "Add OAuth authentication"
+# Requirements clearly defined upfront
+
+# EXECUTE Phase (task-by-task)
+# Task 1: OAuth config (30 lines)
+# Task 2: Login route (50 lines)
+# Task 3: Token validation (40 lines)
+# Each task: small, reviewable, matches spec
+```
+
+**Result:** Same value as before, but works for ANY deliverable.
 
 ---
 
@@ -544,40 +707,40 @@ project-root/
 ```
 
 **1. SPEC Phase** (5-15 min)
-- Write what you want to build (requirements, not code)
+- Define what you want to deliver (research, content, analysis, code - anything)
 - Use `/spec-new` to create proposal
 - AI helps structure your thinking
-- Validate format: `openspec validate --strict`
+- Clear success criteria defined upfront
 
 **2. ALIGN Phase** (2-5 min)
 - Review spec with `/spec-read [change-id]`
-- AI summarizes understanding
+- AI summarizes what it will deliver
 - You ask questions, clarify, approve
-- **No code written until you approve!**
+- **No work starts until you approve!**
 
-**3. EXECUTE Phase** (varies by project)
+**3. EXECUTE Phase** (varies by deliverable)
 - Use `/spec-next-task [change-id]` to get next task
-- AI implements ONE task at a time
-- You review each small chunk
-- Check off when complete: `- [x]`
+- AI completes ONE task at a time
+- You review each small piece
+- Check off when approved: `- [x]`
 
 **4. VERIFY Phase** (10-20 min)
 - Run `/spec-validate [change-id]`
-- Test against requirements
-- Verify all tasks complete
-- Code review checklist
+- Validate against requirements
+- Confirm all tasks complete
+- Quality checklist passed
 
 **5. ARCHIVE Phase** (2 min)
 - Run `/spec-archive [change-id]`
 - Moves to `changes/archive/YYYY-MM-DD-[change-id]/`
-- Updates delivered specs
+- Updates knowledge base
 - Preserves full context forever
 
 ### Key Principle
 
-**Specs are the source of truth. Code implements specs. Not the other way around.**
+**Specs are the source of truth. Deliverables implement specs. Not the other way around.**
 
-If something's wrong, you fix the spec first, then regenerate code. This prevents drift and keeps AI aligned with your intent.
+If something's wrong, you fix the spec first, then regenerate the deliverable. This prevents drift and keeps AI aligned with your intent - whether you're building software, creating content, or conducting research.
 
 ---
 
@@ -624,13 +787,16 @@ All contributions welcome - from typo fixes to major features!
 ## 🙏 Credits
 
 **Built on the shoulders of giants:**
-- **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** by Fission-AI - The spec-driven framework
-- **[Claude Code](https://claude.com/claude-code)** by Anthropic - AI pair programmer
-- **Spec-First AI** methodology - Inspired by product management best practices
+- **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** by Fission-AI - Spec-driven development framework
+- **[Claude Code](https://claude.com/claude-code)** by Anthropic - AI collaboration tool
+- **Spec-First AI** methodology - Product management principles applied to AI collaboration
 
 **Created by:** [Travis Johnson](https://github.com/travcjohnson)
-- Product manager learning to code through vibecoding
+- Product manager who got tired of AI chaos
+- Reimagined spec-driven development for knowledge workers
 - Building in public, sharing what works
+
+**The insight:** The same principles that make software development organized (specs, incremental delivery, historical context) work for **any** knowledge work. This template proves it.
 
 ---
 
@@ -644,7 +810,7 @@ See [LICENSE](LICENSE) for details.
 
 ## ⭐ Star This Repo
 
-If this template saves you time (and sanity), give it a star! ⭐
+If this template brings structure to your AI chaos, give it a star! ⭐
 
 It helps others discover it and motivates me to keep improving it.
 
@@ -652,11 +818,13 @@ It helps others discover it and motivates me to keep improving it.
 
 <div align="center">
 
-**Ready to stop fighting AI and start building with it?**
+**Ready to orchestrate AI like a pro?**
 
 [**Use This Template →**](https://github.com/travcjohnson/openspec-project-template/generate)
 
-Built with ❤️ by someone who was tired of reviewing thousand-line code dumps.
+Built with ❤️ by someone who was tired of AI chaos and zero historical context.
+
+*Not just for code. For any deliverable.*
 
 **Version 1.0.0** | Last Updated: 2025-11-08
 

@@ -1,56 +1,285 @@
 # OpenSpec + Spec-First AI Project Template
 
-**A complete project management system for building with AI assistants**
+> **Stop getting thousand-line code dumps from AI. Start building exactly what you spec'd.**
 
-Version: 1.0.0
-Created: 2025-11-08
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/travcjohnson/openspec-project-template/releases)
+[![OpenSpec](https://img.shields.io/badge/OpenSpec-0.14.0-green.svg)](https://github.com/Fission-AI/OpenSpec)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
----
+A production-ready project management system that ensures AI assistants build **exactly** what you specify, in small reviewable chunks, with full historical context.
 
-## What is This?
-
-This is a reusable project template that combines:
-- **OpenSpec** - Spec-driven development framework by Fission-AI
-- **Spec-First AI Workflow** - 5-phase methodology (SPEC → ALIGN → EXECUTE → VERIFY → ARCHIVE)
-- **Claude Code Integration** - Custom slash commands and automation
-
-Use this template to start any new project with AI-assisted development.
+**Built by a product manager learning to code. Battle-tested through vibecoding.** 🚀
 
 ---
 
-## Quick Start
+## 🤔 The Problem
 
-### 1. Copy This Template
+You're building with AI (Claude, Cursor, Copilot, whatever) and this keeps happening:
 
-```bash
-cp -r "AI Project" "Your New Project"
-cd "Your New Project"
+```
+You: "Add user authentication"
+
+AI: *generates 847 lines of code across 12 files*
+
+You: "Wait, this isn't what I wanted..."
 ```
 
-### 2. Customize for Your Project
+Sound familiar?
 
-Edit `openspec/project.md`:
-- Fill in `[bracketed sections]` with your project details
-- Update tech stack, conventions, constraints
-- Add domain-specific context
+**The issue:** AI doesn't know what you actually want until you've already reviewed hundreds of lines of code.
 
-### 3. Create Your First Feature
+**The cost:** Wasted time, scope creep, "I'll just rewrite this myself" moments, and zero historical context for why decisions were made.
+
+---
+
+## ✨ The Solution
+
+This template gives you a **spec-driven development workflow** that fixes all of that:
+
+### Before Implementation:
+1. 📝 **SPEC** - Write what you want (not code, just requirements)
+2. 🤝 **ALIGN** - AI confirms understanding, you approve
+3. ✅ **Only then** does AI start building
+
+### During Implementation:
+4. 🛠️ **EXECUTE** - AI builds **one task at a time** (not wholesale dumps)
+5. ✔️ **VERIFY** - Validate against your original spec
+6. 📦 **ARCHIVE** - Preserve context for the future
+
+**Result:** Small, reviewable changes. No surprises. Full traceability.
+
+---
+
+## 🎯 Why You'd Want This
+
+### If you're building with AI:
+- ✅ **No more scope creep** - AI builds exactly what's in the spec
+- ✅ **Small, reviewable changes** - 5-10 tasks instead of 500 line dumps
+- ✅ **Clear completion criteria** - You know when you're "done"
+- ✅ **Historical context** - Understand decisions made 6 months ago
+
+### If you're learning to code (like me):
+- ✅ **Learn by doing** - See patterns emerge from real implementations
+- ✅ **Understand the "why"** - Specs force you to think through requirements
+- ✅ **Product manager friendly** - Write user stories, get working code
+- ✅ **No CS degree needed** - Start building real projects today
+
+### If you're managing projects:
+- ✅ **Transparent progress** - See exactly what's done vs pending
+- ✅ **Easy handoffs** - Complete context for new team members
+- ✅ **Audit trail** - Every decision documented and timestamped
+- ✅ **Quality controls** - Validation at every phase
+
+---
+
+## 🚀 What You Get
+
+This isn't just docs - it's a **complete, working system**:
+
+### 🎛️ OpenSpec Framework
+Proven spec-driven development structure from [Fission-AI](https://github.com/Fission-AI/OpenSpec)
+
+### ⚡ Custom Slash Commands
+7 commands that guide you through the entire workflow:
+- `/spec-new` - Start a feature
+- `/spec-next-task` - Get next thing to build
+- `/spec-validate` - Check your work
+- ...and more
+
+### 🤖 AI Integration
+Works seamlessly with Claude Code (other AI assistants supported via OpenSpec)
+
+### 📚 Complete Documentation
+- Step-by-step workflow guide
+- Troubleshooting playbook
+- Real-world examples
+- Best practices from actual usage
+
+### 🛠️ Automation Scripts
+Task parser utility, validation helpers, progress tracking
+
+---
+
+## 💪 Real-World Example
+
+**Before this template:**
+```
+You: "Build a user dashboard"
+AI: *3 hours later, 1200 lines of code you have to review*
+You: "This is overwhelming, and half of it isn't what I wanted"
+```
+
+**With this template:**
+```bash
+# SPEC Phase (5 minutes)
+/spec-new  # "Build a user dashboard"
+# AI helps you write clear requirements
+
+# ALIGN Phase (2 minutes)
+/spec-read user-dashboard
+# AI: "I understand you want: profile widget, activity feed, settings panel"
+You: "Yes, approved"
+
+# EXECUTE Phase (task-by-task)
+/spec-next-task user-dashboard
+# AI: "Task 1: Create profile widget component (30 lines)"
+# ✅ Complete, review, approve
+
+/spec-next-task user-dashboard
+# AI: "Task 2: Add activity feed with mock data (45 lines)"
+# ✅ Complete, review, approve
+
+# Continue until done...
+# Each step is small, reviewable, and matches your spec
+```
+
+**Result:** Same feature, built incrementally, zero surprises, full control.
+
+---
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+You'll need these installed first:
 
 ```bash
-# See available commands
+# Node.js (for OpenSpec CLI and scripts)
+node --version  # Should be v18 or higher
+# Don't have it? → https://nodejs.org/
+
+# Git (for version control)
+git --version
+# Don't have it? → https://git-scm.com/
+
+# Claude Code (for AI assistance)
+# Get it → https://claude.com/claude-code
+
+# GitHub CLI (optional but recommended)
+gh --version
+# Don't have it? → https://cli.github.com/
+```
+
+### Step 1: Install OpenSpec CLI
+
+```bash
+npm install -g @fission-ai/openspec@latest
+
+# Verify installation
+openspec --version
+# Should show: 0.14.0 or higher
+```
+
+### Step 2: Create Your Project from Template
+
+**Option A: Using GitHub (Recommended)**
+
+1. Go to https://github.com/travcjohnson/openspec-project-template
+2. Click the green **"Use this template"** button
+3. Name your repo (e.g., `my-awesome-project`)
+4. Clone it:
+   ```bash
+   gh repo clone yourusername/my-awesome-project
+   cd my-awesome-project
+   ```
+
+**Option B: Using GitHub CLI (Faster)**
+
+```bash
+# Create new repo from template
+gh repo create my-awesome-project \
+  --template travcjohnson/openspec-project-template \
+  --public \
+  --clone
+
+cd my-awesome-project
+```
+
+**Option C: Manual Clone**
+
+```bash
+# Clone the template
+git clone https://github.com/travcjohnson/openspec-project-template.git my-awesome-project
+cd my-awesome-project
+
+# Remove template's git history
+rm -rf .git
+git init
+git checkout -b main
+```
+
+### Step 3: Customize for Your Project
+
+Edit `openspec/project.md` and replace all `[bracketed sections]`:
+
+```bash
+# Open in your editor
+code openspec/project.md  # VS Code
+# or
+vim openspec/project.md   # Vim
+# or
+nano openspec/project.md  # Nano
+```
+
+**What to fill in:**
+- Project purpose and goals
+- Tech stack (language, framework, database)
+- Coding conventions (naming, style)
+- Domain context (industry terms, workflows)
+- Constraints (timeline, budget, resources)
+
+**Example:**
+```markdown
+## Project Overview
+
+### Purpose
+[DELETE THIS] Build an AI tool for video editors...
+
+### Tech Stack
+[DELETE THIS] Python, FastAPI, SQLite...
+```
+
+### Step 4: Commit Your Customizations
+
+```bash
+git add openspec/project.md
+git commit -m "feat: customize project for my use case"
+git push
+```
+
+### Step 5: Start Building! 🎉
+
+```bash
+# See what's available
 openspec list
 
-# Or use Claude Code slash command
+# Create your first feature
+/spec-new
+
+# Follow the prompts, and you're off!
+```
+
+---
+
+## 🎬 Quick Start (TL;DR)
+
+```bash
+# 1. Install OpenSpec
+npm install -g @fission-ai/openspec@latest
+
+# 2. Create from template
+gh repo create my-project --template travcjohnson/openspec-project-template --clone
+cd my-project
+
+# 3. Customize
+code openspec/project.md  # Fill in [brackets]
+
+# 4. Build
 /spec-new
 ```
 
-### 4. Follow the Workflow
-
-```
-SPEC → ALIGN → EXECUTE → VERIFY → ARCHIVE
-```
-
-See [docs/WORKFLOW.md](docs/WORKFLOW.md) for complete guide.
+**That's it!** You're ready to build with AI the right way.
 
 ---
 
@@ -306,48 +535,129 @@ project-root/
 
 ---
 
-## Requirements
+## 🏗️ How It Works
 
-- **OpenSpec CLI**: `npm install -g @fission-ai/openspec@latest`
-- **Claude Code**: For slash commands and AI assistance
-- **Node.js**: For task parser script
-- **Git**: For version control
+### The 5-Phase Workflow
+
+```
+📝 SPEC → 🤝 ALIGN → 🛠️ EXECUTE → ✔️ VERIFY → 📦 ARCHIVE
+```
+
+**1. SPEC Phase** (5-15 min)
+- Write what you want to build (requirements, not code)
+- Use `/spec-new` to create proposal
+- AI helps structure your thinking
+- Validate format: `openspec validate --strict`
+
+**2. ALIGN Phase** (2-5 min)
+- Review spec with `/spec-read [change-id]`
+- AI summarizes understanding
+- You ask questions, clarify, approve
+- **No code written until you approve!**
+
+**3. EXECUTE Phase** (varies by project)
+- Use `/spec-next-task [change-id]` to get next task
+- AI implements ONE task at a time
+- You review each small chunk
+- Check off when complete: `- [x]`
+
+**4. VERIFY Phase** (10-20 min)
+- Run `/spec-validate [change-id]`
+- Test against requirements
+- Verify all tasks complete
+- Code review checklist
+
+**5. ARCHIVE Phase** (2 min)
+- Run `/spec-archive [change-id]`
+- Moves to `changes/archive/YYYY-MM-DD-[change-id]/`
+- Updates delivered specs
+- Preserves full context forever
+
+### Key Principle
+
+**Specs are the source of truth. Code implements specs. Not the other way around.**
+
+If something's wrong, you fix the spec first, then regenerate code. This prevents drift and keeps AI aligned with your intent.
 
 ---
 
-## Documentation
+## 📚 Documentation
 
-- [docs/WORKFLOW.md](docs/WORKFLOW.md) - Complete workflow guide
-- [openspec/project.md](openspec/project.md) - Project context template
-- [openspec/AGENTS.md](openspec/AGENTS.md) - AI assistant instructions
-- [scripts/README.md](scripts/README.md) - Script documentation
-
----
-
-## Learn More
-
-- **OpenSpec**: [github.com/Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
-- **Claude Code**: [claude.com/claude-code](https://claude.com/claude-code)
-- **Spec-First AI**: See original document that inspired this workflow
+| Resource | Description |
+|----------|-------------|
+| **[docs/WORKFLOW.md](docs/WORKFLOW.md)** | Complete workflow guide with examples |
+| **[openspec/project.md](openspec/project.md)** | Project context template (customize this!) |
+| **[openspec/AGENTS.md](openspec/AGENTS.md)** | AI assistant instructions |
+| **[scripts/README.md](scripts/README.md)** | Automation script documentation |
 
 ---
 
-## License
+## 🛟 Support & Community
 
-This template is provided as-is for personal and commercial use.
+### Need Help?
+
+1. **Read the docs** - [docs/WORKFLOW.md](docs/WORKFLOW.md) covers 95% of questions
+2. **Run `/spec-workflow`** - Interactive guide in Claude Code
+3. **Check examples** - See patterns in the workflow guide
+4. **Open an issue** - [GitHub Issues](https://github.com/travcjohnson/openspec-project-template/issues)
+
+### Share Your Wins
+
+Built something cool with this template? Let me know!
+- Tweet at me: [@travcjohnson](https://twitter.com/travcjohnson) (if you know my handle)
+- Open a discussion: [GitHub Discussions](https://github.com/travcjohnson/openspec-project-template/discussions)
+- Show it off: Add a "Built with OpenSpec Template" badge
+
+### Contributing
+
+Found a bug? Have an improvement?
+
+1. **Fork the repo**
+2. **Make your changes**
+3. **Submit a PR**
+4. **Share what you learned**
+
+All contributions welcome - from typo fixes to major features!
 
 ---
 
-## Contributing
+## 🙏 Credits
 
-Suggestions for improving this template:
-1. Open an issue with your idea
-2. Or fork and submit a pull request
-3. Share learnings and patterns you discover
+**Built on the shoulders of giants:**
+- **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** by Fission-AI - The spec-driven framework
+- **[Claude Code](https://claude.com/claude-code)** by Anthropic - AI pair programmer
+- **Spec-First AI** methodology - Inspired by product management best practices
+
+**Created by:** [Travis Johnson](https://github.com/travcjohnson)
+- Product manager learning to code through vibecoding
+- Building in public, sharing what works
 
 ---
 
-**Ready to build?** Run `/spec-workflow` to get started!
+## 📄 License
 
-**Last Updated**: 2025-11-08
-**Template Version**: 1.0.0
+MIT License - Use it however you want, personally or commercially.
+
+See [LICENSE](LICENSE) for details.
+
+---
+
+## ⭐ Star This Repo
+
+If this template saves you time (and sanity), give it a star! ⭐
+
+It helps others discover it and motivates me to keep improving it.
+
+---
+
+<div align="center">
+
+**Ready to stop fighting AI and start building with it?**
+
+[**Use This Template →**](https://github.com/travcjohnson/openspec-project-template/generate)
+
+Built with ❤️ by someone who was tired of reviewing thousand-line code dumps.
+
+**Version 1.0.0** | Last Updated: 2025-11-08
+
+</div>
